@@ -1,0 +1,15 @@
+{
+  "codigo": "MAT01356",
+  "nome": "Equações Diferenciais e Diferenças Finitas",
+  "semestre": "2027/1",
+  "turma": "Terça e quinta, 18:30 às 20:10",
+  "horario_curto": "TER E QUI 18:30–20:10",
+  "cor_destaque": "#ffb020",
+  "cor_destaque_escura": "#9a6200",
+  "areas": [
+    { "n": 1, "prova": "P1", "data_prova": null },
+    { "n": 2, "prova": "P2", "data_prova": null }
+  ],
+  "inicio_area_2": null,
+  "goatcounter": null
+}
